@@ -12,6 +12,8 @@ fig = plot_price(ticker)
 st.plotly_chart(fig)
 
 
+
+
 draft.py
 
 
